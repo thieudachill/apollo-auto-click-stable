@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Apollo Automation</h1>
+    
+    <div class="status">
+      <div id="status">Ready</div>
+    </div>
+    
+    <div class="controls">
+      <button id="startLearning">Start Position Learning</button>
+      <button id="startAutomation">Start Automation</button>
+      <button id="stop">Stop</button>
+    </div>
+    
+    <div class="positions">
+      <h3>Learned Positions:</h3>
+      <ul id="positionsList"></ul>
+    </div>
+    
+    <div class="actions">
+      <button id="clearPositions">Clear All Positions</button>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
